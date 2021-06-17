@@ -1,4 +1,4 @@
-# Kreativkonzeption 4. Semester - Escape Game fürs Smartphone
+**Kreativkonzeption 4. Semester - Escape Game fürs Smartphone**
 
 Hey, wir sind Laura und Hannah und möchten euch heute unser Escape Game vorstellen. Gerade in den Zeiten von Corona war es nicht möglich sich mit allen seinen Freunden zu treffen und coole Dinge zu unternehmen.
 
