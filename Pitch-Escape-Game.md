@@ -6,9 +6,5 @@
 
 **Sicherlich kennt ihr alle Escape Rooms, bei denen man in einer vorgegebenen Zeit Rätsel lösen muss, um rauszukommen. Das Escape Game verfolgt genau diese Taktik, nur dass ihr euch auf einem Piratenschiff befindet auf der Suche nach einem Schatz. Und auf dieser Schatzsuche werdet ihr immer wieder auf Rätsel und knifflige Denkaufgaben stoßen, die ihr gemeinsam lösen sollt.**
 
-**Die Figuren unseres Spiels sind:**
-**1. Captain Kringelbart**
-**2. Papagei Poppy**
-**3. Holzbein-Timo**
-**4. Schiffsjunge Solly**
+**Die Figuren unseres Spiels sind Captain Kringelbart, Papagei Poppy, Holzbein-Timo und der kleine Schiffsjunge Solly.**
 
